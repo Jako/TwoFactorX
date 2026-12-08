@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.1.6] - TBA
 
+### Changed
+
+- Only pass the default snippet properties and the set snippet parameters to the hooks
+
 ### Fixed
 
 - Don't log the suppressed open_basedir warnings of Composer during the installation
